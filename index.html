@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Tailwind Demo</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Set default font to Inter */
+        html {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 min-h-screen">
+
+    <!-- 1. Header (Demonstrates Flex, Padding, Hover, and Fixed Position) -->
+    <header class="sticky top-0 z-30 bg-white shadow-md">
+        <div class="container mx-auto p-4 flex justify-between items-center">
+            <!-- Logo/Branding -->
+            <a href="#" class="text-2xl font-extrabold text-blue-600 tracking-tight">
+                SwiftUI
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-6">
+                <a href="#"
+                    class="text-base font-medium text-gray-600 hover:text-blue-700 transition-colors duration-200">Features</a>
+                <a href="#"
+                    class="text-base font-medium text-gray-600 hover:text-blue-700 transition-colors duration-200">Pricing</a>
+                <a href="#"
+                    class="text-base font-medium text-gray-600 hover:text-blue-700 transition-colors duration-200">Docs</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <button
+                class="px-4 py-2 bg-blue-600 text-white font-semibold rounded-full shadow-lg hover:bg-blue-700 focus:outline-none focus:ring-4 focus:ring-blue-300 transition-all duration-300">
+                Sign Up
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto px-4 py-12 lg:py-20 space-y-16">
+
+        <!-- 2. Hero Section (Demonstrates large Typography, Margin, and Max Width) -->
+        <section class="text-center">
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-black text-gray-900 leading-tight mb-4">
+                Build Incredible Web Experiences.
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                The fastest way to launch beautiful, responsive websites without writing custom CSS.
+            </p>
+            <div class="space-x-4">
+                <button
+                    class="px-8 py-3 text-lg bg-indigo-600 text-white font-bold rounded-lg shadow-xl hover:bg-indigo-700 focus:ring-4 focus:ring-indigo-300 transition-transform transform hover:scale-105">
+                    Get Started Free
+                </button>
+                <button
+                    class="px-8 py-3 text-lg border-2 border-gray-300 text-gray-700 font-bold rounded-lg hover:bg-gray-100 transition-colors">
+                    Learn More
+                </button>
+            </div>
+        </section>
+
+        <!-- 3. Feature Grid (Demonstrates Responsive Grid, Sizing, and Shadows) -->
+        <section class="pt-10">
+            <h2 class="text-3xl font-bold text-center mb-10 text-gray-900">Core Features</h2>
+
+            <!-- Grid Layout: 1 column on small, 2 on medium, 3 on large screens -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Feature Card 1 -->
+                <div
+                    class="bg-white p-6 h-full rounded-xl shadow-lg border border-gray-100 transform transition duration-500 hover:shadow-2xl hover:-translate-y-1">
+                    <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Speedy Development</h3>
+                    <p class="text-gray-600 text-base">Write less code and launch faster with pre-designed utility
+                        classes.</p>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div
+                    class="bg-white p-6 h-full rounded-xl shadow-lg border border-gray-100 transform transition duration-500 hover:shadow-2xl hover:-translate-y-1">
+                    <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9.75 17L9.25 20.25"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Full Responsiveness</h3>
+                    <p class="text-gray-600 text-base">Classes are inherently responsive, adapting layouts for mobile,
+                        tablet, and desktop.</p>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div
+                    class="bg-white p-6 h-full rounded-xl shadow-lg border border-gray-100 transform transition duration-500 hover:shadow-2xl hover:-translate-y-1">
+                    <div class="w-10 h-10 bg-yellow-100 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 8c2.485 0 4.5 2.015 4.5 4.5S14.485 17 12 17s-4.5-2.015-4.5-4.5S9.515 8 12 8z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Customizable Design</h3>
+                    <p class="text-gray-600 text-base">Easily adjust colors, spacing, and typography to fit your unique
+                        brand identity.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. Secondary CTA Banner (Demonstrates different background colors and rounded corners) -->
+        <section class="bg-purple-600 text-white p-8 sm:p-12 rounded-3xl mt-16 text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">Ready to Launch Your Project?</h2>
+            <p class="text-purple-100 text-lg mb-6 max-w-2xl mx-auto">
+                Join thousands of developers building modern interfaces today.
+            </p>
+            <a href="#"
+                class="inline-block px-10 py-4 text-xl bg-white text-purple-700 font-bold rounded-full shadow-2xl hover:bg-gray-100 transition-colors transform hover:scale-105">
+                Start Building
+            </a>
+        </section>
+
+    </main>
+
+    <!-- 5. Footer (Demonstrates small text, opacity, border, and position) -->
+    <footer class="mt-12 border-t border-gray-200 bg-white">
+        <div class="container mx-auto px-4 py-6 text-center">
+            <p class="text-sm text-gray-500 opacity-90">
+                &copy; 2024 SwiftUI Demo. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
